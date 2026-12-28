@@ -2,19 +2,20 @@
 
 **Create. Design. Inspire.** Poster, flyer and social graphics editor for Android 7.0 and newer.
 
-## 1.0.0 test build
+The app looks here for new versions (Settings, Updates). The files are under [Releases](https://github.com/abukaiser/AKAposter-releases/releases).
 
 | File | For |
 |---|---|
-| `1.0.0/AKAposter-1.0.0-arm64-v8a.apk` | Almost every phone from the last years. Take this one |
-| `1.0.0/AKAposter-1.0.0-armeabi-v7a.apk` | Older 32-bit phones |
-| `1.0.0/AKAposter-1.0.0-x86_64.apk` | Emulators, some Chromebooks |
-| `1.0.0/AKAposter-1.0.0.aab` | App bundle, to check the build. Google Play does not accept it, because it has a debug signature |
+| `AKAposter-<version>-arm64-v8a.apk` | Almost every phone from the last years. Take this one |
+| `AKAposter-<version>-armeabi-v7a.apk` | Older 32-bit phones |
+| `AKAposter-<version>-x86_64.apk` | Emulators, some Chromebooks |
+| `latest.json` | Read by the app: version, changes, sizes and checksums |
 
-`1.0.0/SHA256SUMS` has the checksums.
+To install the first time, copy the APK to the phone, open it and allow installation from this source. After that the app updates itself.
 
-To install, copy the APK to the phone, open it and allow installation from this source.
+All releases are signed with the same key. SHA-256 of its certificate:
+`1991f81b5fe2aa939193f75a0f9606b25c827da9a965d354fd224a4eb82ed754`
 
-**This is for testing.** It is signed with a temporary debug key. A later version signed with the final key cannot update it: you have to uninstall this one, which deletes its designs. Save them first: Settings, "Back up all designs".
+## The 1.0.0 folder
 
-What was tested and what was not is in `PROGRESS.md` of the source repository.
+`1.0.0/` holds the first test build. It has a temporary debug key and no update feature, so newer versions cannot install over it. To move on from it: Settings, "Back up all designs", uninstall, install the new version, restore.
