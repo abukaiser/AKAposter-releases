@@ -16,6 +16,10 @@ To install the first time, copy the APK to the phone, open it and allow installa
 All releases are signed with the same key. SHA-256 of its certificate:
 `1991f81b5fe2aa939193f75a0f9606b25c827da9a965d354fd224a4eb82ed754`
 
+## The download page
+
+`docs/` is the page that "Send the app" shares, served by GitHub Pages at https://abukaiser.github.io/AKAposter-releases/. Its button always gets the newest release.
+
 ## The 1.0.0 folder
 
 `1.0.0/` holds the first test build. It has a temporary debug key and no update feature, so newer versions cannot install over it. To move on from it: Settings, "Back up all designs", uninstall, install the new version, restore.
